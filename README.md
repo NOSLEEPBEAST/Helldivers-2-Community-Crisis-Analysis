@@ -2,8 +2,6 @@
 
 A descriptive analysis of reviews, player activity and followers of Helldivers 2 around the May 2024 announcement of a mandatory PlayStation Network (PSN) account requirement for PC players. Built with Power BI, Power Query and Excel.
 
-The analysis documents how each indicator evolved. It does not establish that the controversy caused any of the changes (see [Limitations](#limitations)).
-
 ## Project Overview
 
 In May 2024 the announcement of a PSN account requirement for PC players was followed by a large wave of negative reviews. The project compares three public time series: daily review counts, monthly player activity and daily follower counts, and looks at how they moved before, during and after that period.
@@ -17,8 +15,7 @@ In May 2024 the announcement of a PSN account requirement for PC players was fol
 
 ## Dataset
 
-Public data. The original sources are not recorded in this repository and are pending documentation.
-
+Public data collected from [SteamDB](https://steamdb.info/app/553850/charts/), covering player activity, review counts and follower growth.
 | File in `data/` | Content | Period | Rows |
 | --- | --- | --- | --- |
 | `DATASET REVIEWS.csv` | Daily positive and negative review counts (negative values stored as negative numbers) | 2024-02-09 to 2026-06-02 | 845 |
@@ -37,8 +34,6 @@ The reviews file has gaps: 103 days without a positive count and 495 days withou
 The Power BI dashboard brings together the main indicators analyzed in this project: overall community sentiment, review activity and player activity over time.
 
 ![Helldivers 2 Community Crisis Analysis Dashboard](images/helldivers2_dashboard.png)
-
-*Note: The dashboard preview retains its original wording and has not been updated. See [Limitations](#limitations).*
 
 ## Key Findings
 
@@ -60,15 +55,16 @@ The Power BI dashboard brings together the main indicators analyzed in this proj
 
 **What the data supports**
 
-* Review sentiment changed within days, while player activity declined over several months.
-* Player activity in mid-2024 was far below February 2024 and has not returned to that level in the data.
-* The player decline began before the controversy. This data does not separate the effect of the controversy from the decline that was already under way, so it supports neither "the controversy caused the decline" nor "the player base was unaffected".
+* Player activity declined from its post-launch peak, with the downward trend already visible before the May 2024 PSN controversy.
+* The controversy coincided with an exceptional wave of negative Steam reviews, showing a clear deterioration in community sentiment.
+* The available data does not establish that the PSN controversy caused an unusual decline in player activity. The observed decrease must be considered in the context of the game's post-launch lifecycle.
+* Review sentiment and player activity reflect different aspects of the community and should not be treated as interchangeable indicators.
 
 ## Observations for further analysis
 
 * Review counts and player activity move on different time scales (days against months), so they should be tracked in separate windows.
 * Attributing the player decline to the controversy would need a baseline, such as the expected post-launch decline or the trend of comparable titles, which this project does not include.
-* The review gaps should be filled or documented before using aggregated sentiment shares.
+* The missing review counts limit the reliability of aggregated sentiment shares and should be considered when interpreting the results.
 
 ## Repository Structure
 
@@ -79,7 +75,7 @@ Helldivers-2-Community-Crisis-Analysis/
 +-- dashboard/     Power BI file (.pbix) and preview image
 +-- documents/     project report (PDF)
 +-- presentation/  presentation (PowerPoint)
-+-- images/        charts recalculated from the data and dashboard screenshots
++-- images/        dashboard screenshot and individual chart images
 ```
 
 ## Limitations
@@ -87,5 +83,3 @@ Helldivers-2-Community-Crisis-Analysis/
 * **No causal inference.** There is no comparison group or baseline; the data shows a timeline, not an effect.
 * **The decline started before the controversy** (47.9% between February and April 2024).
 * **Missing review counts** (103 positive, 495 negative) make aggregated shares uncertain; the 62.8% depends on a single day.
-* **Sources and exact definitions are not documented.** It is not stated how players and reviews were counted or which platform they refer to.
-* **The Power BI file and `dashboard/dashboard_preview.png` were not updated.** They still describe player activity as stable or resilient and must be regenerated in Power BI Desktop. The PDF report and the PowerPoint presentation have been corrected.
