@@ -38,16 +38,6 @@ The Power BI dashboard brings together the main indicators analyzed in this proj
 
 ![Helldivers 2 Community Crisis Analysis Dashboard](images/helldivers2_dashboard.png)
 
-The following images provide additional views of the individual indicators.
-
-![Overall review sentiment](images/Donut.png)
-
-![Key performance indicators](images/KPIS.png)
-
-![Review activity](images/REVIEWS.png)
-
-![Follower growth](images/FOLLOWERS.png)
-
 *Note: The dashboard preview retains its original wording and has not been updated. See [Limitations](#limitations).*
 
 ## Key Findings
