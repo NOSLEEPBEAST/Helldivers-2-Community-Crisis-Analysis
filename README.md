@@ -34,11 +34,21 @@ The reviews file has gaps: 103 days without a positive count and 495 days withou
 
 ## Charts
 
-Charts recalculated from the three CSV files in `data/`. They replace the preview image of the Power BI dashboard, which still carries the earlier wording and has to be regenerated (see Limitations).
+The Power BI dashboard brings together the main indicators analyzed in this project: overall community sentiment, review activity and player activity over time.
 
-![Daily reviews around May 2024](images/reviews_around_may_2024.png)
+![Helldivers 2 Community Crisis Analysis Dashboard](images/helldivers2_dashboard.png)
 
-![Monthly average players](images/monthly_average_players.png)
+The following images provide additional views of the individual indicators.
+
+![Overall review sentiment](images/Donut.png)
+
+![Key performance indicators](images/KPIS.png)
+
+![Review activity](images/REVIEWS.png)
+
+![Follower growth](images/FOLLOWERS.png)
+
+*Note: The dashboard preview retains its original wording and has not been updated. See [Limitations](#limitations).*
 
 ## Key Findings
 
